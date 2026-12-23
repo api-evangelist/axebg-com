@@ -1,0 +1,31 @@
+aid: axebg-com
+name: AxeBG
+description: 'AxeBG is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/axebg-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://axebg.com
+- type: Documentation
+  url: https://axebg.com/background-remover-api
+x-submission-notes: 'OWNER SUBMISSION. AxeBG is an AI background remover API and MCP server operated by
+  Software Automated Ltd (UK). Download full-resolution images free. No account, no watermark, no card.
+  OpenAPI spec: https://axebg.com/openapi.json — MCP server: https://axebg.com/api/mcp — llms.txt: https://axebg.com/llms.txt.
+  Paid API'
+x-submission-probe: 2026-12-23 root 200 253067 0 -> axebg.com/; invented path 404; /openapi.json 200;
+  /llms.txt 200
